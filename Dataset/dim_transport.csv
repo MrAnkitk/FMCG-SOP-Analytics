@@ -1,0 +1,11 @@
+TransportKey,TransportVendor,TransportType
+1,BlueDart,Air
+2,Ecom Express,Air
+3,Ecom Express,Road
+4,Delhivery,Rail
+5,FedEx,Air
+6,Delhivery,Road
+7,DHL,Rail
+8,DHL,Road
+9,BlueDart,Road
+10,Ecom Express,Road

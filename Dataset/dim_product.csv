@@ -1,0 +1,501 @@
+ProductKey,ProductName,Brand,Category,SubCategory,SKU,UnitPrice,CostPrice
+1,Herbal Shampoo Variant 001,Freshora,Personal Care,Detergents,SKU0001,285.68,136.09
+2,Dishwash Liquid Variant 002,NutriVale,Home Care,Detergents,SKU0002,1019.86,578.83
+3,Salted Peanuts Variant 003,DailyNest,Snacks,Detergents,SKU0003,118.03,60.54
+4,Chocolate Biscuits Variant 004,PureHarvest,Snacks,Skin Care,SKU0004,82.62,66.84
+5,Fruit Beverage Variant 005,GlowNest,Beverages,Packaged Foods,SKU0005,267.93,194.0
+6,Surface Cleaner Variant 006,HomeShine,Home Care,Milk Products,SKU0006,1003.24,472.35
+7,Instant Coffee Variant 007,NatureRoot,Beverages,Skin Care,SKU0007,618.08,302.89
+8,Packaged Water Variant 008,TasteTrail,Beverages,Juice,SKU0008,880.61,679.58
+9,Cookies Variant 009,AquaBloom,Snacks,Juice,SKU0009,356.12,160.33
+10,Snack Mix Variant 010,CareSpring,Snacks,Packaged Foods,SKU0010,1076.07,745.95
+11,Potato Chips Variant 011,GoldenGrain,Snacks,Milk Products,SKU0011,434.4,345.27
+12,Bath Soap Variant 012,UrbanFresh,Personal Care,Milk Products,SKU0012,842.99,422.73
+13,Salted Peanuts Variant 013,VitaChoice,Snacks,Biscuits,SKU0013,556.85,309.58
+14,Body Lotion Variant 014,BrightLife,Personal Care,Packaged Foods,SKU0014,606.76,376.55
+15,Fruit Beverage Variant 015,FarmCrest,Beverages,Biscuits,SKU0015,904.17,619.78
+16,Corn Puffs Variant 016,TrueTaste,Snacks,Detergents,SKU0016,818.4,489.52
+17,Paneer Variant 017,SoftLeaf,Dairy,Juice,SKU0017,569.11,353.63
+18,Face Cream Variant 018,PrimeWell,Personal Care,Detergents,SKU0018,409.33,296.57
+19,Yoghurt Variant 019,HappyHome,Dairy,Packaged Foods,SKU0019,682.43,356.33
+20,Snack Mix Variant 020,EverPure,Snacks,Biscuits,SKU0020,222.66,172.31
+21,Floor Cleaner Variant 021,Freshora,Home Care,Detergents,SKU0021,325.14,237.31
+22,Orange Juice Variant 022,NutriVale,Beverages,Detergents,SKU0022,122.93,82.65
+23,Face Wash Variant 023,DailyNest,Personal Care,Skin Care,SKU0023,908.05,616.47
+24,Body Lotion Variant 024,PureHarvest,Personal Care,Milk Products,SKU0024,1061.64,587.3
+25,Hair Oil Variant 025,GlowNest,Personal Care,Biscuits,SKU0025,1026.42,749.93
+26,Corn Puffs Variant 026,HomeShine,Snacks,Skin Care,SKU0026,408.78,269.8
+27,Wheat Crackers Variant 027,NatureRoot,Snacks,Milk Products,SKU0027,687.55,427.49
+28,Room Freshener Variant 028,TasteTrail,Home Care,Milk Products,SKU0028,106.18,51.39
+29,Cookies Variant 029,AquaBloom,Snacks,Packaged Foods,SKU0029,672.56,497.75
+30,Conditioner Variant 030,CareSpring,Personal Care,Detergents,SKU0030,58.74,28.77
+31,Floor Cleaner Variant 031,GoldenGrain,Home Care,Milk Products,SKU0031,638.94,347.73
+32,Bath Soap Variant 032,UrbanFresh,Personal Care,Detergents,SKU0032,1070.73,497.87
+33,Butter Variant 033,VitaChoice,Dairy,Packaged Foods,SKU0033,902.47,503.31
+34,Cheese Slices Variant 034,BrightLife,Dairy,Juice,SKU0034,907.7,528.05
+35,Fresh Curd Variant 035,FarmCrest,Dairy,Milk Products,SKU0035,402.51,216.25
+36,Green Tea Variant 036,TrueTaste,Beverages,Detergents,SKU0036,257.01,184.29
+37,Instant Coffee Variant 037,SoftLeaf,Beverages,Juice,SKU0037,637.22,358.21
+38,Ghee Variant 038,PrimeWell,Dairy,Packaged Foods,SKU0038,1046.72,740.55
+39,Cookies Variant 039,HappyHome,Snacks,Detergents,SKU0039,70.44,40.54
+40,Dishwash Bar Variant 040,EverPure,Home Care,Milk Products,SKU0040,509.71,242.06
+41,Mango Drink Variant 041,Freshora,Beverages,Juice,SKU0041,774.4,547.11
+42,Toned Milk Variant 042,NutriVale,Dairy,Juice,SKU0042,466.28,352.12
+43,Face Wash Variant 043,DailyNest,Personal Care,Juice,SKU0043,364.21,265.28
+44,Body Lotion Variant 044,PureHarvest,Personal Care,Packaged Foods,SKU0044,891.13,533.02
+45,Fabric Freshener Variant 045,GlowNest,Home Care,Packaged Foods,SKU0045,1077.84,831.94
+46,Corn Puffs Variant 046,HomeShine,Snacks,Biscuits,SKU0046,329.61,204.36
+47,Paneer Variant 047,NatureRoot,Dairy,Detergents,SKU0047,1150.88,812.78
+48,Banana Chips Variant 048,TasteTrail,Snacks,Juice,SKU0048,286.46,224.26
+49,Cleaning Powder Variant 049,AquaBloom,Home Care,Juice,SKU0049,891.06,619.87
+50,Conditioner Variant 050,CareSpring,Personal Care,Skin Care,SKU0050,713.67,403.57
+51,Potato Chips Variant 051,GoldenGrain,Snacks,Skin Care,SKU0051,205.6,115.39
+52,Bath Soap Variant 052,UrbanFresh,Personal Care,Milk Products,SKU0052,593.66,281.02
+53,Face Wash Variant 053,VitaChoice,Personal Care,Juice,SKU0053,539.09,304.17
+54,Chocolate Biscuits Variant 054,BrightLife,Snacks,Milk Products,SKU0054,1058.14,605.9
+55,Hair Oil Variant 055,FarmCrest,Personal Care,Detergents,SKU0055,1168.27,738.06
+56,Green Tea Variant 056,TrueTaste,Beverages,Detergents,SKU0056,220.76,122.26
+57,Paneer Variant 057,SoftLeaf,Dairy,Skin Care,SKU0057,805.51,429.45
+58,Banana Chips Variant 058,PrimeWell,Snacks,Juice,SKU0058,816.55,556.08
+59,Cookies Variant 059,HappyHome,Snacks,Skin Care,SKU0059,474.04,265.96
+60,Dishwash Bar Variant 060,EverPure,Home Care,Biscuits,SKU0060,635.64,508.8
+61,Herbal Shampoo Variant 061,Freshora,Personal Care,Skin Care,SKU0061,612.23,467.13
+62,Dishwash Liquid Variant 062,NutriVale,Home Care,Juice,SKU0062,355.69,217.09
+63,Butter Variant 063,DailyNest,Dairy,Detergents,SKU0063,1136.97,716.32
+64,Lemon Drink Variant 064,PureHarvest,Beverages,Detergents,SKU0064,473.15,233.92
+65,Hair Oil Variant 065,GlowNest,Personal Care,Milk Products,SKU0065,1019.04,804.53
+66,Hand Wash Variant 066,HomeShine,Personal Care,Juice,SKU0066,613.57,436.11
+67,Toothpaste Variant 067,NatureRoot,Personal Care,Detergents,SKU0067,986.67,788.79
+68,Packaged Water Variant 068,TasteTrail,Beverages,Detergents,SKU0068,441.37,357.84
+69,Yoghurt Variant 069,AquaBloom,Dairy,Juice,SKU0069,781.36,629.4
+70,Milk Powder Variant 070,CareSpring,Dairy,Biscuits,SKU0070,1186.14,709.3
+71,Floor Cleaner Variant 071,GoldenGrain,Home Care,Milk Products,SKU0071,812.15,453.38
+72,Toned Milk Variant 072,UrbanFresh,Dairy,Milk Products,SKU0072,537.58,369.32
+73,Butter Variant 073,VitaChoice,Dairy,Biscuits,SKU0073,619.66,428.01
+74,Chocolate Biscuits Variant 074,BrightLife,Snacks,Skin Care,SKU0074,911.62,728.79
+75,Fresh Curd Variant 075,FarmCrest,Dairy,Packaged Foods,SKU0075,1072.96,807.17
+76,Flavoured Milk Variant 076,TrueTaste,Dairy,Skin Care,SKU0076,1116.28,896.32
+77,Instant Coffee Variant 077,SoftLeaf,Beverages,Packaged Foods,SKU0077,306.07,161.94
+78,Packaged Water Variant 078,PrimeWell,Beverages,Juice,SKU0078,1066.11,609.19
+79,Cookies Variant 079,HappyHome,Snacks,Biscuits,SKU0079,652.73,404.12
+80,Dishwash Bar Variant 080,EverPure,Home Care,Juice,SKU0080,291.87,232.89
+81,Floor Cleaner Variant 081,Freshora,Home Care,Skin Care,SKU0081,251.53,198.52
+82,Orange Juice Variant 082,NutriVale,Beverages,Packaged Foods,SKU0082,88.43,40.57
+83,Apple Juice Variant 083,DailyNest,Beverages,Milk Products,SKU0083,1013.64,731.56
+84,Body Lotion Variant 084,PureHarvest,Personal Care,Packaged Foods,SKU0084,34.03,23.6
+85,Cream Biscuits Variant 085,GlowNest,Snacks,Packaged Foods,SKU0085,354.05,214.51
+86,Green Tea Variant 086,HomeShine,Beverages,Packaged Foods,SKU0086,1071.35,518.17
+87,Paneer Variant 087,NatureRoot,Dairy,Milk Products,SKU0087,408.25,223.92
+88,Ghee Variant 088,TasteTrail,Dairy,Detergents,SKU0088,470.94,230.29
+89,Cleaning Powder Variant 089,AquaBloom,Home Care,Milk Products,SKU0089,524.38,387.16
+90,Snack Mix Variant 090,CareSpring,Snacks,Skin Care,SKU0090,197.26,140.87
+91,Mango Drink Variant 091,GoldenGrain,Beverages,Biscuits,SKU0091,315.91,175.49
+92,Bath Soap Variant 092,UrbanFresh,Personal Care,Packaged Foods,SKU0092,971.59,540.86
+93,Face Wash Variant 093,VitaChoice,Personal Care,Detergents,SKU0093,1049.52,713.77
+94,Chocolate Biscuits Variant 094,BrightLife,Snacks,Detergents,SKU0094,1106.36,754.97
+95,Hair Oil Variant 095,FarmCrest,Personal Care,Milk Products,SKU0095,169.87,128.04
+96,Surface Cleaner Variant 096,TrueTaste,Home Care,Skin Care,SKU0096,458.17,276.2
+97,Laundry Liquid Variant 097,SoftLeaf,Home Care,Skin Care,SKU0097,153.71,112.84
+98,Banana Chips Variant 098,PrimeWell,Snacks,Skin Care,SKU0098,616.09,341.02
+99,Cookies Variant 099,HappyHome,Snacks,Juice,SKU0099,613.48,357.19
+100,Conditioner Variant 100,EverPure,Personal Care,Detergents,SKU0100,873.05,679.29
+101,Floor Cleaner Variant 101,Freshora,Home Care,Biscuits,SKU0101,925.7,545.46
+102,Bath Soap Variant 102,NutriVale,Personal Care,Skin Care,SKU0102,880.79,662.48
+103,Butter Variant 103,DailyNest,Dairy,Biscuits,SKU0103,831.41,524.85
+104,Body Lotion Variant 104,PureHarvest,Personal Care,Biscuits,SKU0104,632.28,355.24
+105,Fruit Beverage Variant 105,GlowNest,Beverages,Milk Products,SKU0105,179.61,92.74
+106,Green Tea Variant 106,HomeShine,Beverages,Skin Care,SKU0106,1016.77,664.26
+107,Toothpaste Variant 107,NatureRoot,Personal Care,Packaged Foods,SKU0107,616.79,418.06
+108,Room Freshener Variant 108,TasteTrail,Home Care,Milk Products,SKU0108,857.98,532.35
+109,Cleaning Powder Variant 109,AquaBloom,Home Care,Skin Care,SKU0109,596.28,367.65
+110,Dishwash Bar Variant 110,CareSpring,Home Care,Milk Products,SKU0110,377.73,235.51
+111,Potato Chips Variant 111,GoldenGrain,Snacks,Packaged Foods,SKU0111,1011.1,792.69
+112,Toned Milk Variant 112,UrbanFresh,Dairy,Packaged Foods,SKU0112,759.91,434.12
+113,Toilet Cleaner Variant 113,VitaChoice,Home Care,Milk Products,SKU0113,803.35,606.8
+114,Lemon Drink Variant 114,BrightLife,Beverages,Biscuits,SKU0114,990.49,690.92
+115,Fresh Curd Variant 115,FarmCrest,Dairy,Milk Products,SKU0115,570.3,284.9
+116,Green Tea Variant 116,TrueTaste,Beverages,Packaged Foods,SKU0116,922.21,513.7
+117,Wheat Crackers Variant 117,SoftLeaf,Snacks,Juice,SKU0117,368.06,216.32
+118,Packaged Water Variant 118,PrimeWell,Beverages,Detergents,SKU0118,946.96,630.26
+119,Yoghurt Variant 119,HappyHome,Dairy,Packaged Foods,SKU0119,45.68,24.15
+120,Mixed Fruit Juice Variant 120,EverPure,Beverages,Juice,SKU0120,112.04,77.76
+121,Mango Drink Variant 121,Freshora,Beverages,Biscuits,SKU0121,165.73,132.16
+122,Bath Soap Variant 122,NutriVale,Personal Care,Packaged Foods,SKU0122,574.79,326.94
+123,Face Wash Variant 123,DailyNest,Personal Care,Packaged Foods,SKU0123,502.87,258.79
+124,Cheese Slices Variant 124,PureHarvest,Dairy,Detergents,SKU0124,503.12,401.03
+125,Fruit Beverage Variant 125,GlowNest,Beverages,Juice,SKU0125,811.92,369.45
+126,Surface Cleaner Variant 126,HomeShine,Home Care,Detergents,SKU0126,81.82,46.13
+127,Wheat Crackers Variant 127,NatureRoot,Snacks,Biscuits,SKU0127,926.99,609.09
+128,Banana Chips Variant 128,TasteTrail,Snacks,Juice,SKU0128,459.44,318.15
+129,Cookies Variant 129,AquaBloom,Snacks,Juice,SKU0129,886.51,450.21
+130,Mixed Fruit Juice Variant 130,CareSpring,Beverages,Juice,SKU0130,613.1,364.17
+131,Full Cream Milk Variant 131,GoldenGrain,Dairy,Packaged Foods,SKU0131,1103.9,700.89
+132,Toned Milk Variant 132,UrbanFresh,Dairy,Milk Products,SKU0132,42.83,30.59
+133,Apple Juice Variant 133,VitaChoice,Beverages,Milk Products,SKU0133,95.28,48.78
+134,Cheese Slices Variant 134,BrightLife,Dairy,Biscuits,SKU0134,915.79,509.79
+135,Hair Oil Variant 135,FarmCrest,Personal Care,Skin Care,SKU0135,282.17,196.69
+136,Hand Wash Variant 136,TrueTaste,Personal Care,Packaged Foods,SKU0136,923.22,589.43
+137,Paneer Variant 137,SoftLeaf,Dairy,Juice,SKU0137,613.81,405.06
+138,Banana Chips Variant 138,PrimeWell,Snacks,Skin Care,SKU0138,555.65,372.05
+139,Yoghurt Variant 139,HappyHome,Dairy,Skin Care,SKU0139,590.83,405.8
+140,Conditioner Variant 140,EverPure,Personal Care,Biscuits,SKU0140,766.73,617.48
+141,Floor Cleaner Variant 141,Freshora,Home Care,Biscuits,SKU0141,639.42,494.32
+142,Bath Soap Variant 142,NutriVale,Personal Care,Detergents,SKU0142,952.41,693.76
+143,Salted Peanuts Variant 143,DailyNest,Snacks,Detergents,SKU0143,698.31,506.08
+144,Cheese Slices Variant 144,PureHarvest,Dairy,Milk Products,SKU0144,845.76,504.12
+145,Cream Biscuits Variant 145,GlowNest,Snacks,Detergents,SKU0145,698.43,560.24
+146,Green Tea Variant 146,HomeShine,Beverages,Skin Care,SKU0146,1088.06,786.23
+147,Toothpaste Variant 147,NatureRoot,Personal Care,Detergents,SKU0147,734.55,496.05
+148,Ghee Variant 148,TasteTrail,Dairy,Skin Care,SKU0148,657.47,321.1
+149,Cleaning Powder Variant 149,AquaBloom,Home Care,Biscuits,SKU0149,15.5,8.77
+150,Milk Powder Variant 150,CareSpring,Dairy,Milk Products,SKU0150,830.38,411.43
+151,Full Cream Milk Variant 151,GoldenGrain,Dairy,Milk Products,SKU0151,213.46,140.13
+152,Bath Soap Variant 152,UrbanFresh,Personal Care,Biscuits,SKU0152,162.34,75.65
+153,Toilet Cleaner Variant 153,VitaChoice,Home Care,Detergents,SKU0153,774.61,410.2
+154,Chocolate Biscuits Variant 154,BrightLife,Snacks,Skin Care,SKU0154,868.69,663.99
+155,Fabric Freshener Variant 155,FarmCrest,Home Care,Skin Care,SKU0155,709.18,402.93
+156,Green Tea Variant 156,TrueTaste,Beverages,Juice,SKU0156,152.67,124.58
+157,Paneer Variant 157,SoftLeaf,Dairy,Detergents,SKU0157,311.57,209.77
+158,Room Freshener Variant 158,PrimeWell,Home Care,Milk Products,SKU0158,276.56,206.16
+159,Deodorant Variant 159,HappyHome,Personal Care,Biscuits,SKU0159,535.93,327.92
+160,Snack Mix Variant 160,EverPure,Snacks,Juice,SKU0160,855.36,649.64
+161,Mango Drink Variant 161,Freshora,Beverages,Skin Care,SKU0161,1193.56,787.91
+162,Dishwash Liquid Variant 162,NutriVale,Home Care,Skin Care,SKU0162,19.9,9.97
+163,Salted Peanuts Variant 163,DailyNest,Snacks,Packaged Foods,SKU0163,149.67,87.29
+164,Glass Cleaner Variant 164,PureHarvest,Home Care,Milk Products,SKU0164,42.93,20.47
+165,Fabric Freshener Variant 165,GlowNest,Home Care,Skin Care,SKU0165,652.18,300.58
+166,Corn Puffs Variant 166,HomeShine,Snacks,Biscuits,SKU0166,461.71,246.42
+167,Laundry Liquid Variant 167,NatureRoot,Home Care,Biscuits,SKU0167,980.34,551.38
+168,Banana Chips Variant 168,TasteTrail,Snacks,Detergents,SKU0168,336.44,185.52
+169,Yoghurt Variant 169,AquaBloom,Dairy,Milk Products,SKU0169,1139.35,702.57
+170,Snack Mix Variant 170,CareSpring,Snacks,Skin Care,SKU0170,591.53,266.78
+171,Potato Chips Variant 171,GoldenGrain,Snacks,Milk Products,SKU0171,1077.49,601.95
+172,Masala Namkeen Variant 172,UrbanFresh,Snacks,Milk Products,SKU0172,1051.91,810.89
+173,Toilet Cleaner Variant 173,VitaChoice,Home Care,Milk Products,SKU0173,1031.02,632.19
+174,Cheese Slices Variant 174,BrightLife,Dairy,Packaged Foods,SKU0174,839.68,686.59
+175,Hair Oil Variant 175,FarmCrest,Personal Care,Milk Products,SKU0175,300.2,227.58
+176,Hand Wash Variant 176,TrueTaste,Personal Care,Juice,SKU0176,1132.04,858.29
+177,Laundry Liquid Variant 177,SoftLeaf,Home Care,Detergents,SKU0177,367.07,275.76
+178,Ghee Variant 178,PrimeWell,Dairy,Juice,SKU0178,765.58,379.38
+179,Cleaning Powder Variant 179,HappyHome,Home Care,Skin Care,SKU0179,586.56,420.99
+180,Dishwash Bar Variant 180,EverPure,Home Care,Detergents,SKU0180,831.89,664.5
+181,Potato Chips Variant 181,Freshora,Snacks,Skin Care,SKU0181,740.74,377.82
+182,Bath Soap Variant 182,NutriVale,Personal Care,Juice,SKU0182,1146.65,850.41
+183,Apple Juice Variant 183,DailyNest,Beverages,Packaged Foods,SKU0183,1046.98,691.36
+184,Cheese Slices Variant 184,PureHarvest,Dairy,Biscuits,SKU0184,248.65,182.36
+185,Cream Biscuits Variant 185,GlowNest,Snacks,Skin Care,SKU0185,831.87,618.99
+186,Green Tea Variant 186,HomeShine,Beverages,Packaged Foods,SKU0186,992.37,674.92
+187,Paneer Variant 187,NatureRoot,Dairy,Milk Products,SKU0187,648.84,476.81
+188,Packaged Water Variant 188,TasteTrail,Beverages,Detergents,SKU0188,648.87,311.99
+189,Energy Drink Variant 189,AquaBloom,Beverages,Milk Products,SKU0189,793.41,525.27
+190,Mixed Fruit Juice Variant 190,CareSpring,Beverages,Detergents,SKU0190,672.7,375.15
+191,Herbal Shampoo Variant 191,GoldenGrain,Personal Care,Detergents,SKU0191,741.1,520.33
+192,Orange Juice Variant 192,UrbanFresh,Beverages,Milk Products,SKU0192,966.28,718.11
+193,Face Wash Variant 193,VitaChoice,Personal Care,Detergents,SKU0193,564.93,345.97
+194,Lemon Drink Variant 194,BrightLife,Beverages,Juice,SKU0194,1178.23,879.75
+195,Fresh Curd Variant 195,FarmCrest,Dairy,Skin Care,SKU0195,905.68,491.24
+196,Green Tea Variant 196,TrueTaste,Beverages,Detergents,SKU0196,795.21,447.74
+197,Wheat Crackers Variant 197,SoftLeaf,Snacks,Milk Products,SKU0197,476.33,285.12
+198,Face Cream Variant 198,PrimeWell,Personal Care,Packaged Foods,SKU0198,32.62,18.03
+199,Cookies Variant 199,HappyHome,Snacks,Juice,SKU0199,107.05,80.29
+200,Dishwash Bar Variant 200,EverPure,Home Care,Packaged Foods,SKU0200,934.69,567.15
+201,Potato Chips Variant 201,Freshora,Snacks,Juice,SKU0201,723.6,349.76
+202,Bath Soap Variant 202,NutriVale,Personal Care,Milk Products,SKU0202,991.5,499.43
+203,Salted Peanuts Variant 203,DailyNest,Snacks,Packaged Foods,SKU0203,1180.6,653.03
+204,Lemon Drink Variant 204,PureHarvest,Beverages,Packaged Foods,SKU0204,965.74,709.39
+205,Fresh Curd Variant 205,GlowNest,Dairy,Juice,SKU0205,90.63,41.85
+206,Hand Wash Variant 206,HomeShine,Personal Care,Packaged Foods,SKU0206,883.2,619.13
+207,Laundry Liquid Variant 207,NatureRoot,Home Care,Skin Care,SKU0207,204.1,96.43
+208,Face Cream Variant 208,TasteTrail,Personal Care,Milk Products,SKU0208,512.09,396.05
+209,Yoghurt Variant 209,AquaBloom,Dairy,Milk Products,SKU0209,224.95,167.29
+210,Snack Mix Variant 210,CareSpring,Snacks,Detergents,SKU0210,634.63,466.2
+211,Mango Drink Variant 211,GoldenGrain,Beverages,Packaged Foods,SKU0211,1104.75,674.45
+212,Masala Namkeen Variant 212,UrbanFresh,Snacks,Skin Care,SKU0212,1197.34,924.16
+213,Face Wash Variant 213,VitaChoice,Personal Care,Milk Products,SKU0213,1199.75,885.57
+214,Cheese Slices Variant 214,BrightLife,Dairy,Milk Products,SKU0214,738.35,549.99
+215,Cream Biscuits Variant 215,FarmCrest,Snacks,Milk Products,SKU0215,1146.2,928.65
+216,Hand Wash Variant 216,TrueTaste,Personal Care,Skin Care,SKU0216,120.02,97.61
+217,Wheat Crackers Variant 217,SoftLeaf,Snacks,Detergents,SKU0217,717.42,580.13
+218,Banana Chips Variant 218,PrimeWell,Snacks,Milk Products,SKU0218,15.43,9.51
+219,Deodorant Variant 219,HappyHome,Personal Care,Detergents,SKU0219,992.29,508.74
+220,Dishwash Bar Variant 220,EverPure,Home Care,Skin Care,SKU0220,630.63,288.35
+221,Mango Drink Variant 221,Freshora,Beverages,Biscuits,SKU0221,681.96,433.01
+222,Bath Soap Variant 222,NutriVale,Personal Care,Detergents,SKU0222,690.13,389.41
+223,Apple Juice Variant 223,DailyNest,Beverages,Biscuits,SKU0223,964.81,601.49
+224,Body Lotion Variant 224,PureHarvest,Personal Care,Skin Care,SKU0224,817.44,368.78
+225,Fabric Freshener Variant 225,GlowNest,Home Care,Detergents,SKU0225,1079.89,526.5
+226,Surface Cleaner Variant 226,HomeShine,Home Care,Milk Products,SKU0226,575.43,433.64
+227,Toothpaste Variant 227,NatureRoot,Personal Care,Juice,SKU0227,986.34,769.05
+228,Banana Chips Variant 228,TasteTrail,Snacks,Detergents,SKU0228,321.55,237.87
+229,Cookies Variant 229,AquaBloom,Snacks,Biscuits,SKU0229,1127.71,802.12
+230,Milk Powder Variant 230,CareSpring,Dairy,Biscuits,SKU0230,423.0,191.14
+231,Herbal Shampoo Variant 231,GoldenGrain,Personal Care,Skin Care,SKU0231,675.47,339.25
+232,Dishwash Liquid Variant 232,UrbanFresh,Home Care,Biscuits,SKU0232,498.8,400.91
+233,Butter Variant 233,VitaChoice,Dairy,Packaged Foods,SKU0233,1079.68,882.42
+234,Chocolate Biscuits Variant 234,BrightLife,Snacks,Detergents,SKU0234,811.23,479.91
+235,Fruit Beverage Variant 235,FarmCrest,Beverages,Juice,SKU0235,787.96,477.62
+236,Hand Wash Variant 236,TrueTaste,Personal Care,Milk Products,SKU0236,569.62,277.74
+237,Laundry Liquid Variant 237,SoftLeaf,Home Care,Biscuits,SKU0237,360.36,270.22
+238,Ghee Variant 238,PrimeWell,Dairy,Skin Care,SKU0238,1038.16,833.13
+239,Cookies Variant 239,HappyHome,Snacks,Milk Products,SKU0239,257.29,136.79
+240,Milk Powder Variant 240,EverPure,Dairy,Juice,SKU0240,192.85,128.05
+241,Mango Drink Variant 241,Freshora,Beverages,Milk Products,SKU0241,764.51,463.37
+242,Orange Juice Variant 242,NutriVale,Beverages,Detergents,SKU0242,244.58,166.21
+243,Toilet Cleaner Variant 243,DailyNest,Home Care,Biscuits,SKU0243,314.31,172.57
+244,Body Lotion Variant 244,PureHarvest,Personal Care,Detergents,SKU0244,42.02,31.18
+245,Cream Biscuits Variant 245,GlowNest,Snacks,Packaged Foods,SKU0245,827.71,572.03
+246,Surface Cleaner Variant 246,HomeShine,Home Care,Skin Care,SKU0246,1122.23,659.84
+247,Instant Coffee Variant 247,NatureRoot,Beverages,Milk Products,SKU0247,738.37,436.7
+248,Ghee Variant 248,TasteTrail,Dairy,Packaged Foods,SKU0248,886.67,603.94
+249,Cleaning Powder Variant 249,AquaBloom,Home Care,Packaged Foods,SKU0249,79.43,52.14
+250,Conditioner Variant 250,CareSpring,Personal Care,Skin Care,SKU0250,507.96,326.19
+251,Potato Chips Variant 251,GoldenGrain,Snacks,Packaged Foods,SKU0251,708.89,470.23
+252,Dishwash Liquid Variant 252,UrbanFresh,Home Care,Biscuits,SKU0252,1008.8,717.6
+253,Apple Juice Variant 253,VitaChoice,Beverages,Skin Care,SKU0253,821.6,441.26
+254,Cheese Slices Variant 254,BrightLife,Dairy,Biscuits,SKU0254,911.69,482.99
+255,Fresh Curd Variant 255,FarmCrest,Dairy,Juice,SKU0255,432.28,208.96
+256,Flavoured Milk Variant 256,TrueTaste,Dairy,Biscuits,SKU0256,622.58,362.92
+257,Paneer Variant 257,SoftLeaf,Dairy,Detergents,SKU0257,810.81,498.47
+258,Ghee Variant 258,PrimeWell,Dairy,Juice,SKU0258,128.66,88.43
+259,Yoghurt Variant 259,HappyHome,Dairy,Biscuits,SKU0259,809.23,480.88
+260,Mixed Fruit Juice Variant 260,EverPure,Beverages,Milk Products,SKU0260,965.48,577.59
+261,Potato Chips Variant 261,Freshora,Snacks,Milk Products,SKU0261,353.55,244.13
+262,Dishwash Liquid Variant 262,NutriVale,Home Care,Packaged Foods,SKU0262,1138.06,819.74
+263,Apple Juice Variant 263,DailyNest,Beverages,Milk Products,SKU0263,973.59,596.06
+264,Glass Cleaner Variant 264,PureHarvest,Home Care,Juice,SKU0264,940.72,601.13
+265,Hair Oil Variant 265,GlowNest,Personal Care,Detergents,SKU0265,650.12,482.33
+266,Surface Cleaner Variant 266,HomeShine,Home Care,Packaged Foods,SKU0266,596.8,375.95
+267,Toothpaste Variant 267,NatureRoot,Personal Care,Detergents,SKU0267,1061.58,619.07
+268,Banana Chips Variant 268,TasteTrail,Snacks,Juice,SKU0268,92.62,68.07
+269,Energy Drink Variant 269,AquaBloom,Beverages,Skin Care,SKU0269,967.38,703.48
+270,Snack Mix Variant 270,CareSpring,Snacks,Packaged Foods,SKU0270,343.81,225.58
+271,Mango Drink Variant 271,GoldenGrain,Beverages,Packaged Foods,SKU0271,397.86,204.91
+272,Dishwash Liquid Variant 272,UrbanFresh,Home Care,Skin Care,SKU0272,1074.14,728.06
+273,Toilet Cleaner Variant 273,VitaChoice,Home Care,Juice,SKU0273,528.72,424.19
+274,Lemon Drink Variant 274,BrightLife,Beverages,Biscuits,SKU0274,759.53,472.14
+275,Hair Oil Variant 275,FarmCrest,Personal Care,Packaged Foods,SKU0275,444.25,298.47
+276,Corn Puffs Variant 276,TrueTaste,Snacks,Skin Care,SKU0276,988.89,493.76
+277,Paneer Variant 277,SoftLeaf,Dairy,Packaged Foods,SKU0277,472.51,359.78
+278,Packaged Water Variant 278,PrimeWell,Beverages,Biscuits,SKU0278,661.65,409.84
+279,Yoghurt Variant 279,HappyHome,Dairy,Milk Products,SKU0279,344.8,163.04
+280,Snack Mix Variant 280,EverPure,Snacks,Detergents,SKU0280,727.6,462.54
+281,Floor Cleaner Variant 281,Freshora,Home Care,Detergents,SKU0281,858.95,517.64
+282,Masala Namkeen Variant 282,NutriVale,Snacks,Milk Products,SKU0282,954.34,556.99
+283,Butter Variant 283,DailyNest,Dairy,Packaged Foods,SKU0283,826.59,551.92
+284,Chocolate Biscuits Variant 284,PureHarvest,Snacks,Biscuits,SKU0284,1098.08,675.01
+285,Cream Biscuits Variant 285,GlowNest,Snacks,Packaged Foods,SKU0285,503.62,232.0
+286,Hand Wash Variant 286,HomeShine,Personal Care,Biscuits,SKU0286,1058.75,773.75
+287,Paneer Variant 287,NatureRoot,Dairy,Packaged Foods,SKU0287,112.09,88.2
+288,Banana Chips Variant 288,TasteTrail,Snacks,Biscuits,SKU0288,370.35,282.06
+289,Energy Drink Variant 289,AquaBloom,Beverages,Biscuits,SKU0289,700.38,402.81
+290,Conditioner Variant 290,CareSpring,Personal Care,Detergents,SKU0290,484.74,288.0
+291,Herbal Shampoo Variant 291,GoldenGrain,Personal Care,Detergents,SKU0291,883.54,613.28
+292,Toned Milk Variant 292,UrbanFresh,Dairy,Packaged Foods,SKU0292,514.09,264.81
+293,Apple Juice Variant 293,VitaChoice,Beverages,Biscuits,SKU0293,514.76,368.58
+294,Chocolate Biscuits Variant 294,BrightLife,Snacks,Juice,SKU0294,599.54,423.1
+295,Hair Oil Variant 295,FarmCrest,Personal Care,Skin Care,SKU0295,391.28,226.0
+296,Hand Wash Variant 296,TrueTaste,Personal Care,Skin Care,SKU0296,165.64,77.96
+297,Wheat Crackers Variant 297,SoftLeaf,Snacks,Milk Products,SKU0297,434.98,341.38
+298,Face Cream Variant 298,PrimeWell,Personal Care,Biscuits,SKU0298,917.02,472.68
+299,Yoghurt Variant 299,HappyHome,Dairy,Detergents,SKU0299,915.41,416.7
+300,Milk Powder Variant 300,EverPure,Dairy,Packaged Foods,SKU0300,906.37,527.21
+301,Full Cream Milk Variant 301,Freshora,Dairy,Milk Products,SKU0301,323.19,151.77
+302,Orange Juice Variant 302,NutriVale,Beverages,Milk Products,SKU0302,1013.35,796.43
+303,Toilet Cleaner Variant 303,DailyNest,Home Care,Packaged Foods,SKU0303,197.08,149.69
+304,Glass Cleaner Variant 304,PureHarvest,Home Care,Packaged Foods,SKU0304,947.23,459.72
+305,Fresh Curd Variant 305,GlowNest,Dairy,Packaged Foods,SKU0305,90.19,70.57
+306,Green Tea Variant 306,HomeShine,Beverages,Juice,SKU0306,706.09,494.58
+307,Instant Coffee Variant 307,NatureRoot,Beverages,Milk Products,SKU0307,759.25,612.5
+308,Banana Chips Variant 308,TasteTrail,Snacks,Detergents,SKU0308,1155.35,773.13
+309,Cookies Variant 309,AquaBloom,Snacks,Skin Care,SKU0309,546.53,346.37
+310,Dishwash Bar Variant 310,CareSpring,Home Care,Detergents,SKU0310,270.94,198.55
+311,Mango Drink Variant 311,GoldenGrain,Beverages,Packaged Foods,SKU0311,568.3,374.62
+312,Bath Soap Variant 312,UrbanFresh,Personal Care,Juice,SKU0312,1040.99,551.3
+313,Face Wash Variant 313,VitaChoice,Personal Care,Detergents,SKU0313,620.96,332.6
+314,Chocolate Biscuits Variant 314,BrightLife,Snacks,Skin Care,SKU0314,235.69,151.64
+315,Cream Biscuits Variant 315,FarmCrest,Snacks,Milk Products,SKU0315,1051.96,728.37
+316,Flavoured Milk Variant 316,TrueTaste,Dairy,Packaged Foods,SKU0316,85.49,68.27
+317,Instant Coffee Variant 317,SoftLeaf,Beverages,Milk Products,SKU0317,417.8,190.02
+318,Packaged Water Variant 318,PrimeWell,Beverages,Juice,SKU0318,672.03,349.78
+319,Energy Drink Variant 319,HappyHome,Beverages,Biscuits,SKU0319,500.53,275.31
+320,Conditioner Variant 320,EverPure,Personal Care,Detergents,SKU0320,524.94,294.37
+321,Mango Drink Variant 321,Freshora,Beverages,Skin Care,SKU0321,938.12,688.69
+322,Toned Milk Variant 322,NutriVale,Dairy,Juice,SKU0322,810.22,631.44
+323,Toilet Cleaner Variant 323,DailyNest,Home Care,Skin Care,SKU0323,189.6,144.06
+324,Chocolate Biscuits Variant 324,PureHarvest,Snacks,Detergents,SKU0324,123.81,65.61
+325,Fruit Beverage Variant 325,GlowNest,Beverages,Biscuits,SKU0325,1035.04,574.95
+326,Corn Puffs Variant 326,HomeShine,Snacks,Detergents,SKU0326,466.6,263.2
+327,Instant Coffee Variant 327,NatureRoot,Beverages,Juice,SKU0327,549.32,411.74
+328,Face Cream Variant 328,TasteTrail,Personal Care,Detergents,SKU0328,1092.82,799.86
+329,Yoghurt Variant 329,AquaBloom,Dairy,Biscuits,SKU0329,642.96,419.44
+330,Milk Powder Variant 330,CareSpring,Dairy,Milk Products,SKU0330,44.82,26.66
+331,Floor Cleaner Variant 331,GoldenGrain,Home Care,Skin Care,SKU0331,329.15,255.22
+332,Toned Milk Variant 332,UrbanFresh,Dairy,Juice,SKU0332,34.06,26.15
+333,Apple Juice Variant 333,VitaChoice,Beverages,Milk Products,SKU0333,578.81,347.82
+334,Lemon Drink Variant 334,BrightLife,Beverages,Packaged Foods,SKU0334,128.34,93.66
+335,Fresh Curd Variant 335,FarmCrest,Dairy,Juice,SKU0335,831.7,676.97
+336,Hand Wash Variant 336,TrueTaste,Personal Care,Skin Care,SKU0336,474.3,305.19
+337,Toothpaste Variant 337,SoftLeaf,Personal Care,Detergents,SKU0337,1138.07,623.66
+338,Banana Chips Variant 338,PrimeWell,Snacks,Milk Products,SKU0338,695.88,325.82
+339,Cleaning Powder Variant 339,HappyHome,Home Care,Skin Care,SKU0339,774.82,479.97
+340,Mixed Fruit Juice Variant 340,EverPure,Beverages,Milk Products,SKU0340,1121.59,592.76
+341,Herbal Shampoo Variant 341,Freshora,Personal Care,Packaged Foods,SKU0341,70.22,53.82
+342,Toned Milk Variant 342,NutriVale,Dairy,Skin Care,SKU0342,1177.73,636.92
+343,Toilet Cleaner Variant 343,DailyNest,Home Care,Detergents,SKU0343,1108.2,554.0
+344,Lemon Drink Variant 344,PureHarvest,Beverages,Milk Products,SKU0344,240.15,125.16
+345,Hair Oil Variant 345,GlowNest,Personal Care,Juice,SKU0345,136.74,93.35
+346,Hand Wash Variant 346,HomeShine,Personal Care,Skin Care,SKU0346,785.08,584.76
+347,Laundry Liquid Variant 347,NatureRoot,Home Care,Biscuits,SKU0347,1060.95,620.21
+348,Packaged Water Variant 348,TasteTrail,Beverages,Packaged Foods,SKU0348,919.5,546.31
+349,Cookies Variant 349,AquaBloom,Snacks,Detergents,SKU0349,159.44,128.05
+350,Snack Mix Variant 350,CareSpring,Snacks,Biscuits,SKU0350,482.68,286.31
+351,Floor Cleaner Variant 351,GoldenGrain,Home Care,Biscuits,SKU0351,1179.7,740.58
+352,Orange Juice Variant 352,UrbanFresh,Beverages,Skin Care,SKU0352,182.81,117.37
+353,Toilet Cleaner Variant 353,VitaChoice,Home Care,Juice,SKU0353,783.38,598.94
+354,Body Lotion Variant 354,BrightLife,Personal Care,Juice,SKU0354,81.75,62.37
+355,Fabric Freshener Variant 355,FarmCrest,Home Care,Detergents,SKU0355,137.14,63.13
+356,Surface Cleaner Variant 356,TrueTaste,Home Care,Juice,SKU0356,459.55,304.61
+357,Toothpaste Variant 357,SoftLeaf,Personal Care,Milk Products,SKU0357,1131.07,668.51
+358,Room Freshener Variant 358,PrimeWell,Home Care,Juice,SKU0358,153.43,108.88
+359,Cookies Variant 359,HappyHome,Snacks,Skin Care,SKU0359,970.1,546.58
+360,Snack Mix Variant 360,EverPure,Snacks,Skin Care,SKU0360,407.61,330.41
+361,Herbal Shampoo Variant 361,Freshora,Personal Care,Packaged Foods,SKU0361,897.01,487.68
+362,Orange Juice Variant 362,NutriVale,Beverages,Skin Care,SKU0362,851.28,434.77
+363,Face Wash Variant 363,DailyNest,Personal Care,Biscuits,SKU0363,217.56,177.2
+364,Chocolate Biscuits Variant 364,PureHarvest,Snacks,Packaged Foods,SKU0364,455.0,353.74
+365,Fresh Curd Variant 365,GlowNest,Dairy,Milk Products,SKU0365,576.61,459.43
+366,Flavoured Milk Variant 366,HomeShine,Dairy,Packaged Foods,SKU0366,738.82,455.52
+367,Instant Coffee Variant 367,NatureRoot,Beverages,Skin Care,SKU0367,913.22,733.13
+368,Banana Chips Variant 368,TasteTrail,Snacks,Biscuits,SKU0368,709.61,343.26
+369,Energy Drink Variant 369,AquaBloom,Beverages,Detergents,SKU0369,551.39,434.83
+370,Milk Powder Variant 370,CareSpring,Dairy,Skin Care,SKU0370,413.69,255.59
+371,Mango Drink Variant 371,GoldenGrain,Beverages,Biscuits,SKU0371,785.38,460.29
+372,Orange Juice Variant 372,UrbanFresh,Beverages,Packaged Foods,SKU0372,750.79,572.68
+373,Toilet Cleaner Variant 373,VitaChoice,Home Care,Detergents,SKU0373,161.88,122.68
+374,Glass Cleaner Variant 374,BrightLife,Home Care,Milk Products,SKU0374,1010.52,783.37
+375,Fruit Beverage Variant 375,FarmCrest,Beverages,Detergents,SKU0375,149.89,116.45
+376,Hand Wash Variant 376,TrueTaste,Personal Care,Skin Care,SKU0376,721.36,480.3
+377,Wheat Crackers Variant 377,SoftLeaf,Snacks,Juice,SKU0377,787.59,539.53
+378,Banana Chips Variant 378,PrimeWell,Snacks,Detergents,SKU0378,986.27,651.22
+379,Cleaning Powder Variant 379,HappyHome,Home Care,Detergents,SKU0379,208.72,132.46
+380,Dishwash Bar Variant 380,EverPure,Home Care,Biscuits,SKU0380,196.48,88.66
+381,Mango Drink Variant 381,Freshora,Beverages,Packaged Foods,SKU0381,648.4,381.33
+382,Toned Milk Variant 382,NutriVale,Dairy,Biscuits,SKU0382,478.01,293.71
+383,Face Wash Variant 383,DailyNest,Personal Care,Skin Care,SKU0383,912.92,443.54
+384,Cheese Slices Variant 384,PureHarvest,Dairy,Milk Products,SKU0384,334.56,221.09
+385,Fabric Freshener Variant 385,GlowNest,Home Care,Milk Products,SKU0385,659.43,415.0
+386,Surface Cleaner Variant 386,HomeShine,Home Care,Biscuits,SKU0386,523.43,275.79
+387,Wheat Crackers Variant 387,NatureRoot,Snacks,Milk Products,SKU0387,1034.62,663.74
+388,Banana Chips Variant 388,TasteTrail,Snacks,Biscuits,SKU0388,654.54,394.95
+389,Cleaning Powder Variant 389,AquaBloom,Home Care,Skin Care,SKU0389,520.53,387.63
+390,Conditioner Variant 390,CareSpring,Personal Care,Detergents,SKU0390,797.61,564.43
+391,Floor Cleaner Variant 391,GoldenGrain,Home Care,Packaged Foods,SKU0391,911.67,455.3
+392,Orange Juice Variant 392,UrbanFresh,Beverages,Biscuits,SKU0392,1047.09,490.43
+393,Apple Juice Variant 393,VitaChoice,Beverages,Juice,SKU0393,1081.67,776.52
+394,Chocolate Biscuits Variant 394,BrightLife,Snacks,Juice,SKU0394,446.71,277.96
+395,Fruit Beverage Variant 395,FarmCrest,Beverages,Packaged Foods,SKU0395,589.82,398.32
+396,Hand Wash Variant 396,TrueTaste,Personal Care,Skin Care,SKU0396,1079.64,625.5
+397,Toothpaste Variant 397,SoftLeaf,Personal Care,Detergents,SKU0397,206.69,138.47
+398,Face Cream Variant 398,PrimeWell,Personal Care,Packaged Foods,SKU0398,812.75,458.72
+399,Energy Drink Variant 399,HappyHome,Beverages,Biscuits,SKU0399,509.43,261.37
+400,Mixed Fruit Juice Variant 400,EverPure,Beverages,Biscuits,SKU0400,1167.71,638.42
+401,Herbal Shampoo Variant 401,Freshora,Personal Care,Milk Products,SKU0401,471.69,258.81
+402,Toned Milk Variant 402,NutriVale,Dairy,Detergents,SKU0402,1144.54,861.08
+403,Toilet Cleaner Variant 403,DailyNest,Home Care,Juice,SKU0403,429.26,325.96
+404,Cheese Slices Variant 404,PureHarvest,Dairy,Biscuits,SKU0404,1036.02,588.58
+405,Fresh Curd Variant 405,GlowNest,Dairy,Juice,SKU0405,387.03,230.35
+406,Corn Puffs Variant 406,HomeShine,Snacks,Packaged Foods,SKU0406,21.01,16.16
+407,Paneer Variant 407,NatureRoot,Dairy,Skin Care,SKU0407,409.98,277.35
+408,Banana Chips Variant 408,TasteTrail,Snacks,Skin Care,SKU0408,1142.27,820.52
+409,Cleaning Powder Variant 409,AquaBloom,Home Care,Skin Care,SKU0409,866.16,544.34
+410,Conditioner Variant 410,CareSpring,Personal Care,Milk Products,SKU0410,534.55,380.71
+411,Mango Drink Variant 411,GoldenGrain,Beverages,Juice,SKU0411,302.18,163.61
+412,Bath Soap Variant 412,UrbanFresh,Personal Care,Packaged Foods,SKU0412,756.77,436.75
+413,Butter Variant 413,VitaChoice,Dairy,Biscuits,SKU0413,670.51,396.4
+414,Glass Cleaner Variant 414,BrightLife,Home Care,Packaged Foods,SKU0414,1149.71,714.45
+415,Cream Biscuits Variant 415,FarmCrest,Snacks,Biscuits,SKU0415,1088.34,746.32
+416,Surface Cleaner Variant 416,TrueTaste,Home Care,Milk Products,SKU0416,219.28,158.38
+417,Laundry Liquid Variant 417,SoftLeaf,Home Care,Packaged Foods,SKU0417,289.56,148.35
+418,Packaged Water Variant 418,PrimeWell,Beverages,Biscuits,SKU0418,1002.69,530.78
+419,Energy Drink Variant 419,HappyHome,Beverages,Juice,SKU0419,639.8,455.73
+420,Snack Mix Variant 420,EverPure,Snacks,Biscuits,SKU0420,715.21,523.49
+421,Floor Cleaner Variant 421,Freshora,Home Care,Juice,SKU0421,1074.36,602.56
+422,Toned Milk Variant 422,NutriVale,Dairy,Packaged Foods,SKU0422,1124.44,900.5
+423,Salted Peanuts Variant 423,DailyNest,Snacks,Detergents,SKU0423,1103.72,546.1
+424,Glass Cleaner Variant 424,PureHarvest,Home Care,Skin Care,SKU0424,232.1,155.8
+425,Cream Biscuits Variant 425,GlowNest,Snacks,Detergents,SKU0425,618.56,430.71
+426,Flavoured Milk Variant 426,HomeShine,Dairy,Juice,SKU0426,321.92,217.74
+427,Toothpaste Variant 427,NatureRoot,Personal Care,Milk Products,SKU0427,399.49,242.16
+428,Packaged Water Variant 428,TasteTrail,Beverages,Milk Products,SKU0428,26.45,18.7
+429,Energy Drink Variant 429,AquaBloom,Beverages,Skin Care,SKU0429,448.6,326.79
+430,Conditioner Variant 430,CareSpring,Personal Care,Detergents,SKU0430,460.58,213.35
+431,Full Cream Milk Variant 431,GoldenGrain,Dairy,Milk Products,SKU0431,814.04,517.08
+432,Masala Namkeen Variant 432,UrbanFresh,Snacks,Skin Care,SKU0432,120.6,77.06
+433,Toilet Cleaner Variant 433,VitaChoice,Home Care,Detergents,SKU0433,1117.53,725.55
+434,Lemon Drink Variant 434,BrightLife,Beverages,Detergents,SKU0434,100.73,47.13
+435,Fresh Curd Variant 435,FarmCrest,Dairy,Packaged Foods,SKU0435,616.67,493.04
+436,Green Tea Variant 436,TrueTaste,Beverages,Detergents,SKU0436,487.45,339.65
+437,Laundry Liquid Variant 437,SoftLeaf,Home Care,Packaged Foods,SKU0437,325.72,173.07
+438,Room Freshener Variant 438,PrimeWell,Home Care,Packaged Foods,SKU0438,37.29,24.02
+439,Yoghurt Variant 439,HappyHome,Dairy,Packaged Foods,SKU0439,777.68,610.84
+440,Conditioner Variant 440,EverPure,Personal Care,Biscuits,SKU0440,966.78,497.88
+441,Mango Drink Variant 441,Freshora,Beverages,Detergents,SKU0441,583.39,466.05
+442,Masala Namkeen Variant 442,NutriVale,Snacks,Juice,SKU0442,223.38,168.98
+443,Apple Juice Variant 443,DailyNest,Beverages,Biscuits,SKU0443,1052.49,801.76
+444,Chocolate Biscuits Variant 444,PureHarvest,Snacks,Milk Products,SKU0444,917.37,722.82
+445,Fabric Freshener Variant 445,GlowNest,Home Care,Packaged Foods,SKU0445,893.89,511.48
+446,Green Tea Variant 446,HomeShine,Beverages,Biscuits,SKU0446,1008.73,676.58
+447,Toothpaste Variant 447,NatureRoot,Personal Care,Skin Care,SKU0447,645.72,401.72
+448,Face Cream Variant 448,TasteTrail,Personal Care,Biscuits,SKU0448,561.67,416.7
+449,Deodorant Variant 449,AquaBloom,Personal Care,Detergents,SKU0449,998.05,616.29
+450,Conditioner Variant 450,CareSpring,Personal Care,Skin Care,SKU0450,1163.39,949.3
+451,Floor Cleaner Variant 451,GoldenGrain,Home Care,Detergents,SKU0451,679.71,414.14
+452,Toned Milk Variant 452,UrbanFresh,Dairy,Biscuits,SKU0452,284.85,150.48
+453,Toilet Cleaner Variant 453,VitaChoice,Home Care,Skin Care,SKU0453,274.09,220.85
+454,Glass Cleaner Variant 454,BrightLife,Home Care,Milk Products,SKU0454,332.97,169.21
+455,Cream Biscuits Variant 455,FarmCrest,Snacks,Milk Products,SKU0455,701.5,494.65
+456,Surface Cleaner Variant 456,TrueTaste,Home Care,Milk Products,SKU0456,618.4,400.74
+457,Paneer Variant 457,SoftLeaf,Dairy,Juice,SKU0457,643.26,344.14
+458,Packaged Water Variant 458,PrimeWell,Beverages,Skin Care,SKU0458,161.56,75.73
+459,Cleaning Powder Variant 459,HappyHome,Home Care,Biscuits,SKU0459,1115.88,598.83
+460,Milk Powder Variant 460,EverPure,Dairy,Biscuits,SKU0460,987.71,656.97
+461,Potato Chips Variant 461,Freshora,Snacks,Packaged Foods,SKU0461,530.31,316.14
+462,Bath Soap Variant 462,NutriVale,Personal Care,Packaged Foods,SKU0462,708.58,447.72
+463,Butter Variant 463,DailyNest,Dairy,Biscuits,SKU0463,641.83,353.67
+464,Glass Cleaner Variant 464,PureHarvest,Home Care,Detergents,SKU0464,295.15,165.46
+465,Cream Biscuits Variant 465,GlowNest,Snacks,Packaged Foods,SKU0465,876.74,710.03
+466,Flavoured Milk Variant 466,HomeShine,Dairy,Skin Care,SKU0466,452.62,313.45
+467,Instant Coffee Variant 467,NatureRoot,Beverages,Milk Products,SKU0467,496.03,357.04
+468,Ghee Variant 468,TasteTrail,Dairy,Biscuits,SKU0468,300.17,164.13
+469,Energy Drink Variant 469,AquaBloom,Beverages,Skin Care,SKU0469,642.44,336.85
+470,Milk Powder Variant 470,CareSpring,Dairy,Milk Products,SKU0470,826.98,648.32
+471,Full Cream Milk Variant 471,GoldenGrain,Dairy,Juice,SKU0471,899.18,595.71
+472,Masala Namkeen Variant 472,UrbanFresh,Snacks,Biscuits,SKU0472,838.89,384.24
+473,Salted Peanuts Variant 473,VitaChoice,Snacks,Juice,SKU0473,338.67,255.39
+474,Cheese Slices Variant 474,BrightLife,Dairy,Milk Products,SKU0474,256.06,121.41
+475,Fresh Curd Variant 475,FarmCrest,Dairy,Biscuits,SKU0475,68.75,50.93
+476,Corn Puffs Variant 476,TrueTaste,Snacks,Milk Products,SKU0476,535.67,314.71
+477,Wheat Crackers Variant 477,SoftLeaf,Snacks,Juice,SKU0477,803.47,385.98
+478,Banana Chips Variant 478,PrimeWell,Snacks,Milk Products,SKU0478,643.44,472.06
+479,Cookies Variant 479,HappyHome,Snacks,Skin Care,SKU0479,1017.85,807.91
+480,Dishwash Bar Variant 480,EverPure,Home Care,Detergents,SKU0480,934.41,689.36
+481,Mango Drink Variant 481,Freshora,Beverages,Skin Care,SKU0481,106.23,70.04
+482,Dishwash Liquid Variant 482,NutriVale,Home Care,Detergents,SKU0482,466.43,252.29
+483,Salted Peanuts Variant 483,DailyNest,Snacks,Biscuits,SKU0483,744.34,422.54
+484,Lemon Drink Variant 484,PureHarvest,Beverages,Packaged Foods,SKU0484,85.64,51.82
+485,Fruit Beverage Variant 485,GlowNest,Beverages,Milk Products,SKU0485,711.98,410.94
+486,Green Tea Variant 486,HomeShine,Beverages,Juice,SKU0486,884.75,543.69
+487,Instant Coffee Variant 487,NatureRoot,Beverages,Skin Care,SKU0487,227.07,131.21
+488,Ghee Variant 488,TasteTrail,Dairy,Milk Products,SKU0488,1048.19,717.97
+489,Yoghurt Variant 489,AquaBloom,Dairy,Juice,SKU0489,42.5,30.38
+490,Mixed Fruit Juice Variant 490,CareSpring,Beverages,Milk Products,SKU0490,1029.22,764.39
+491,Potato Chips Variant 491,GoldenGrain,Snacks,Milk Products,SKU0491,47.46,37.52
+492,Orange Juice Variant 492,UrbanFresh,Beverages,Detergents,SKU0492,1108.71,843.56
+493,Face Wash Variant 493,VitaChoice,Personal Care,Skin Care,SKU0493,979.63,767.07
+494,Chocolate Biscuits Variant 494,BrightLife,Snacks,Biscuits,SKU0494,1114.86,573.67
+495,Hair Oil Variant 495,FarmCrest,Personal Care,Milk Products,SKU0495,192.19,119.32
+496,Surface Cleaner Variant 496,TrueTaste,Home Care,Detergents,SKU0496,967.44,701.29
+497,Laundry Liquid Variant 497,SoftLeaf,Home Care,Biscuits,SKU0497,640.67,400.78
+498,Packaged Water Variant 498,PrimeWell,Beverages,Biscuits,SKU0498,1175.67,865.43
+499,Cleaning Powder Variant 499,HappyHome,Home Care,Detergents,SKU0499,1161.03,902.69
+500,Conditioner Variant 500,EverPure,Personal Care,Juice,SKU0500,1042.19,526.86
